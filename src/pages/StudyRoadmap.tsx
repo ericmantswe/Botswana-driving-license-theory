@@ -91,66 +91,8 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
             </div>
           }
         >
-          {/* STEP 1: Syllabus Structure */}
-          <Step title="1. Official Syllabus">
-            <div className="space-y-4 py-1">
-              <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
-                <BookOpen className="w-5 h-5 text-charcoal-800" />
-                <h3>The 14 DRTS Lessons</h3>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-                <div className="p-3 rounded-xl bg-charcoal-50">
-                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 1–4: Foundations</span>
-                  <span className="text-charcoal-500 leading-normal">
-                    Licences, road signs, traffic signals & lane selection.
-                  </span>
-                </div>
-                <div className="p-3 rounded-xl bg-charcoal-50">
-                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 5–8: Driving Rules</span>
-                  <span className="text-charcoal-500 leading-normal">
-                    Speed limits, following distance & intersection priority.
-                  </span>
-                </div>
-                <div className="p-3 rounded-xl bg-charcoal-50">
-                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 9–11: Operations</span>
-                  <span className="text-charcoal-500 leading-normal">
-                    Parking, hazards, breakdowns & towing.
-                  </span>
-                </div>
-                <div className="p-3 rounded-xl bg-charcoal-50">
-                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 12–14: Vehicle Tech</span>
-                  <span className="text-charcoal-500 leading-normal">
-                    Tyres, brakes, trailer safety & eco-driving.
-                  </span>
-                </div>
-              </div>
-
-              {/* Road Sign Previews */}
-              <div className="pt-1">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-charcoal-400 block mb-2">
-                  Sample Road Signs
-                </span>
-                <div className="flex items-center gap-2.5 overflow-x-auto pb-1">
-                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
-                    <img src="/book-images/sign-crossroads-danger.png" alt="Danger sign" className="w-9 h-9 object-contain" />
-                    <span className="text-xs font-semibold text-charcoal-800">Danger Crossroads</span>
-                  </div>
-                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
-                    <img src="/book-images/sign-speed-limit-60-wet.png" alt="Speed limit sign" className="w-9 h-9 object-contain" />
-                    <span className="text-xs font-semibold text-charcoal-800">Speed 60 (Wet)</span>
-                  </div>
-                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
-                    <img src="/book-images/sign-steep-hill.png" alt="Steep hill sign" className="w-9 h-9 object-contain" />
-                    <span className="text-xs font-semibold text-charcoal-800">Steep Hill 10%</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </Step>
-
-          {/* STEP 2: Exam Format & Pass Standard */}
-          <Step title="2. Exam & 80% Rule">
+          {/* STEP 1: Exam Format & Pass Standard */}
+          <Step title="1. Exam & 80% Rule">
             <div className="space-y-4 py-1">
               <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
                 <ShieldCheck className="w-5 h-5 text-emerald-600" />
@@ -196,6 +138,64 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
                 <div className="flex items-start space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>Instant explanation upon submitting each answer.</span>
+                </div>
+              </div>
+            </div>
+          </Step>
+
+          {/* STEP 2: Official Syllabus */}
+          <Step title="2. Official Syllabus">
+            <div className="space-y-4 py-1">
+              <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
+                <BookOpen className="w-5 h-5 text-charcoal-800" />
+                <h3>The 14 DRTS Lessons</h3>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 1–4: Foundations</span>
+                  <span className="text-charcoal-500 leading-normal">
+                    Licences, road signs, traffic signals &amp; lane selection.
+                  </span>
+                </div>
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 5–8: Driving Rules</span>
+                  <span className="text-charcoal-500 leading-normal">
+                    Speed limits, following distance &amp; intersection priority.
+                  </span>
+                </div>
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 9–11: Operations</span>
+                  <span className="text-charcoal-500 leading-normal">
+                    Parking, hazards, breakdowns &amp; towing.
+                  </span>
+                </div>
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 12–14: Vehicle Tech</span>
+                  <span className="text-charcoal-500 leading-normal">
+                    Tyres, brakes, trailer safety &amp; eco-driving.
+                  </span>
+                </div>
+              </div>
+
+              {/* Road Sign Previews */}
+              <div className="pt-1">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-charcoal-400 block mb-2">
+                  Sample Road Signs
+                </span>
+                <div className="flex items-center gap-2.5 overflow-x-auto pb-1">
+                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
+                    <img src="/book-images/sign-crossroads-danger.png" alt="Danger sign" className="w-9 h-9 object-contain" />
+                    <span className="text-xs font-semibold text-charcoal-800">Danger Crossroads</span>
+                  </div>
+                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
+                    <img src="/book-images/sign-speed-limit-60-wet.png" alt="Speed limit sign" className="w-9 h-9 object-contain" />
+                    <span className="text-xs font-semibold text-charcoal-800">Speed 60 (Wet)</span>
+                  </div>
+                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
+                    <img src="/book-images/sign-steep-hill.png" alt="Steep hill sign" className="w-9 h-9 object-contain" />
+                    <span className="text-xs font-semibold text-charcoal-800">Steep Hill 10%</span>
+                  </div>
                 </div>
               </div>
             </div>
