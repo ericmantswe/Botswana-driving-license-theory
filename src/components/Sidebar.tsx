@@ -40,19 +40,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           background: '#353942',
         }}
       >
-        {/* Top: App Brand Logo */}
-        <div className="flex flex-col items-center gap-5 w-full">
-          <div
-            className="w-10 h-10 rounded-2xl bg-white flex items-center justify-center cursor-pointer transition-transform hover:scale-105 active:scale-95"
-            onClick={() => onSelectTab('dashboard')}
-            title="BW Driving Theory"
-          >
-            <div className="w-5 h-5 flex items-center justify-center text-[#24272f] font-black tracking-tighter text-base">
-              BW
-            </div>
-          </div>
-
-          {/* Nav Items */}
+        {/* Nav Items */}
+        <div className="flex flex-col items-center w-full">
           <nav className="flex flex-col items-center gap-2.5 w-full">
             {navItems.map((item) => {
               const Icon = item.icon;
@@ -131,10 +120,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         className="md:hidden flex items-center justify-between px-4 py-3 border-b border-zinc-700/50 z-50 sticky top-12"
         style={{ background: '#353942' }}
       >
-        <div className="flex items-center space-x-2.5">
-          <div className="w-8 h-8 rounded-xl bg-white flex items-center justify-center text-[#24272f] font-black text-xs">
-            BW
-          </div>
+        <div className="flex items-center">
           <span className="text-white font-semibold text-sm">Theory Prep</span>
         </div>
 
