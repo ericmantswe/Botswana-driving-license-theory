@@ -24,22 +24,34 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
 }) => {
   return (
     <div className="space-y-8 max-w-4xl mx-auto">
-      {/* Header */}
-      <div>
-        <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-charcoal-100 text-charcoal-700 text-xs font-semibold mb-3">
-          <Compass className="w-3.5 h-3.5 text-charcoal-900" />
-          <span>Class B & EB Interactive Study Guide</span>
+      {/* Hero Banner with Watercolour background */}
+      <div
+        className="relative rounded-2xl overflow-hidden min-h-[160px] sm:min-h-[200px] flex flex-col justify-end"
+        style={{
+          backgroundImage: `url('/Watercolour Young Drivers and City Road.png')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center bottom',
+          backgroundRepeat: 'no-repeat',
+        }}
+      >
+        {/* Gradient overlay so text is readable on the lighter top */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/60 via-white/30 to-white/5 pointer-events-none" />
+        <div className="relative z-10 p-5 sm:p-7">
+          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/70 backdrop-blur-sm text-charcoal-700 text-xs font-semibold mb-3">
+            <Compass className="w-3.5 h-3.5 text-charcoal-900" />
+            <span>Class B & EB Study Guide</span>
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-bold text-charcoal-950 tracking-tight drop-shadow-sm">
+            Theory Exam Roadmap
+          </h1>
+          <p className="text-sm sm:text-base text-charcoal-700 mt-1 max-w-xl leading-relaxed">
+            Step-by-step preparation for the official Botswana DRTS theory exam.
+          </p>
         </div>
-        <h1 className="text-2xl sm:text-3xl font-bold text-charcoal-950 tracking-tight">
-          Theory Exam Preparation Roadmap
-        </h1>
-        <p className="text-sm sm:text-base text-charcoal-500 mt-1 max-w-2xl leading-relaxed">
-          Master the official Botswana DRTS driving licence theory curriculum step-by-step using our interactive roadmap.
-        </p>
       </div>
 
       {/* Stepper Card */}
-      <div className="bg-white rounded-2xl border border-charcoal-200 p-4 sm:p-6">
+      <div className="bg-charcoal-50/70 rounded-2xl p-4 sm:p-6">
         <Stepper
           theme="light"
           accentColor="#18181b"
@@ -72,7 +84,7 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
                 </button>
                 <button
                   onClick={onOpenTopics}
-                  className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-5 py-2.5 rounded-xl border border-charcoal-300 text-charcoal-700 font-medium text-sm hover:bg-charcoal-100 transition-all"
+                  className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-5 py-2.5 rounded-xl bg-charcoal-100 text-charcoal-800 font-medium text-sm hover:bg-charcoal-200 transition-all"
                 >
                   <Layers className="w-4 h-4" />
                   <span>Explore All 14 Lessons</span>
@@ -83,68 +95,56 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
         >
           {/* STEP 1: Syllabus Structure */}
           <Step title="1. Official Syllabus">
-            <div className="space-y-4 py-2">
+            <div className="space-y-4 py-1">
               <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
                 <BookOpen className="w-5 h-5 text-charcoal-800" />
-                <h3>The 14 DRTS Curriculum Lessons</h3>
+                <h3>The 14 DRTS Lessons</h3>
               </div>
-              <p className="text-sm text-charcoal-600 leading-relaxed">
-                The Department of Road Transport and Safety (DRTS) official manual <em>"Let's drive safely"</em> divides all driving theory into 14 distinct lessons:
-              </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs">
-                <div className="p-3 rounded-xl bg-charcoal-50 border border-charcoal-200">
-                  <span className="font-semibold text-charcoal-900 block mb-1">Lessons 1–4: Foundations</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 1–4: Foundations</span>
                   <span className="text-charcoal-500 leading-normal">
-                    Driver capabilities, licence regulations, road signs & signals, and roadway track selection.
+                    Licences, road signs, traffic signals & lane selection.
                   </span>
                 </div>
-                <div className="p-3 rounded-xl bg-charcoal-50 border border-charcoal-200">
-                  <span className="font-semibold text-charcoal-900 block mb-1">Lessons 5–8: Core Driving</span>
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 5–8: Driving Rules</span>
                   <span className="text-charcoal-500 leading-normal">
-                    Speed limits, following distances, scanning techniques, intersection right of way, and special situations.
+                    Speed limits, following distance & intersection priority.
                   </span>
                 </div>
-                <div className="p-3 rounded-xl bg-charcoal-50 border border-charcoal-200">
-                  <span className="font-semibold text-charcoal-900 block mb-1">Lessons 9–11: Operations</span>
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 9–11: Operations</span>
                   <span className="text-charcoal-500 leading-normal">
-                    Parking, stationary traffic, hazards, breakdowns, towing, and cargo loading.
+                    Parking, hazards, breakdowns & towing.
                   </span>
                 </div>
-                <div className="p-3 rounded-xl bg-charcoal-50 border border-charcoal-200">
-                  <span className="font-semibold text-charcoal-900 block mb-1">Lessons 12–14: Vehicle Tech</span>
+                <div className="p-3 rounded-xl bg-charcoal-50">
+                  <span className="font-semibold text-charcoal-900 block mb-0.5">Lessons 12–14: Vehicle Tech</span>
                   <span className="text-charcoal-500 leading-normal">
-                    Operational safety, tyre condition, brake checks, trailer combinations, and eco-friendly driving.
+                    Tyres, brakes, trailer safety & eco-driving.
                   </span>
                 </div>
               </div>
 
               {/* Road Sign Previews */}
-              <div className="pt-2">
-                <span className="text-xs font-semibold uppercase tracking-wider text-charcoal-400 block mb-2">
-                  Official Road Sign Samples (Lesson 3)
+              <div className="pt-1">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-charcoal-400 block mb-2">
+                  Sample Road Signs
                 </span>
-                <div className="flex items-center gap-3 overflow-x-auto pb-1">
-                  <div className="flex items-center space-x-2 bg-charcoal-50 border border-charcoal-200 rounded-lg p-2 min-w-[170px]">
-                    <img src="/book-images/sign-crossroads-danger.png" alt="Danger sign" className="w-10 h-10 object-contain" />
-                    <div>
-                      <div className="text-[11px] font-semibold text-charcoal-800">Danger Crossroads</div>
-                      <div className="text-[10px] text-charcoal-500">Page 43, Sign 1</div>
-                    </div>
+                <div className="flex items-center gap-2.5 overflow-x-auto pb-1">
+                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
+                    <img src="/book-images/sign-crossroads-danger.png" alt="Danger sign" className="w-9 h-9 object-contain" />
+                    <span className="text-xs font-semibold text-charcoal-800">Danger Crossroads</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-charcoal-50 border border-charcoal-200 rounded-lg p-2 min-w-[170px]">
-                    <img src="/book-images/sign-speed-limit-60-wet.png" alt="Speed limit sign" className="w-10 h-10 object-contain" />
-                    <div>
-                      <div className="text-[11px] font-semibold text-charcoal-800">Speed 60 in Wet</div>
-                      <div className="text-[10px] text-charcoal-500">Page 43, Sign 4</div>
-                    </div>
+                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
+                    <img src="/book-images/sign-speed-limit-60-wet.png" alt="Speed limit sign" className="w-9 h-9 object-contain" />
+                    <span className="text-xs font-semibold text-charcoal-800">Speed 60 (Wet)</span>
                   </div>
-                  <div className="flex items-center space-x-2 bg-charcoal-50 border border-charcoal-200 rounded-lg p-2 min-w-[170px]">
-                    <img src="/book-images/sign-steep-hill.png" alt="Steep hill sign" className="w-10 h-10 object-contain" />
-                    <div>
-                      <div className="text-[11px] font-semibold text-charcoal-800">Steep Hill 10%</div>
-                      <div className="text-[10px] text-charcoal-500">Page 43, Sign 2</div>
-                    </div>
+                  <div className="flex items-center space-x-2 bg-charcoal-50 rounded-lg p-2 min-w-[150px]">
+                    <img src="/book-images/sign-steep-hill.png" alt="Steep hill sign" className="w-9 h-9 object-contain" />
+                    <span className="text-xs font-semibold text-charcoal-800">Steep Hill 10%</span>
                   </div>
                 </div>
               </div>
@@ -153,45 +153,51 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
 
           {/* STEP 2: Exam Format & Pass Standard */}
           <Step title="2. Exam & 80% Rule">
-            <div className="space-y-4 py-2">
+            <div className="space-y-4 py-1">
               <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
                 <ShieldCheck className="w-5 h-5 text-emerald-600" />
-                <h3>Official Passing Benchmark: 80%</h3>
+                <h3>Passing Benchmark: 80%</h3>
               </div>
               <p className="text-sm text-charcoal-600 leading-relaxed">
-                The theoretical driving test in Botswana requires a minimum score of <strong>80%</strong> to receive a passing grade.
+                Minimum <strong>80%</strong> score required to pass the official examination.
               </p>
 
               {/* Stats Highlight Bar */}
-              <div className="grid grid-cols-3 gap-3">
-                <div className="bg-charcoal-50 border border-charcoal-200 rounded-xl p-3 text-center">
+              <div className="grid grid-cols-3 gap-2.5">
+                <div className="bg-charcoal-50 rounded-xl p-3 text-center">
                   <div className="text-xl sm:text-2xl font-bold text-charcoal-950">75</div>
                   <div className="text-xs text-charcoal-500">Total Questions</div>
                 </div>
-                <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-center">
-                  <div className="text-xl sm:text-2xl font-bold text-emerald-700">80%</div>
-                  <div className="text-xs text-emerald-600 font-medium">Passing Score</div>
+                <div 
+                  className="relative overflow-hidden rounded-xl p-3 text-center bg-cover bg-center"
+                  style={{ backgroundImage: `url('/memphis-bg.webp')` }}
+                  title="Passing Benchmark: 80% (Vector Memphis Background by Vecteezy)"
+                >
+                  <div className="absolute inset-0 bg-charcoal-950/25" />
+                  <div className="relative z-10">
+                    <div className="text-xl sm:text-2xl font-black text-white tracking-tight">80%</div>
+                    <div className="text-xs text-white/95 font-semibold">Passing Score</div>
+                  </div>
                 </div>
-                <div className="bg-charcoal-50 border border-charcoal-200 rounded-xl p-3 text-center">
+                <div className="bg-charcoal-50 rounded-xl p-3 text-center">
                   <div className="text-xl sm:text-2xl font-bold text-charcoal-950">60</div>
-                  <div className="text-xs text-charcoal-500">Min. Correct Qs</div>
+                  <div className="text-xs text-charcoal-500">Min. Correct</div>
                 </div>
               </div>
 
               {/* Rules Checklist */}
-              <div className="space-y-2 text-xs text-charcoal-600 bg-charcoal-50 border border-charcoal-200 rounded-xl p-3.5">
-                <div className="font-semibold text-charcoal-900 mb-1">Key Examination Principles:</div>
+              <div className="space-y-2 text-xs text-charcoal-600 bg-charcoal-50 rounded-xl p-3.5">
                 <div className="flex items-start space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span>Each question provides 3 or 4 answer options (A, B, C, D). Only one option is correct.</span>
+                  <span>3 or 4 answer options (A, B, C, D) with exactly one correct answer.</span>
                 </div>
                 <div className="flex items-start space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span>Illustrations depict authentic road situations, intersection priorities, and traffic signage.</span>
+                  <span>Authentic illustrations for road signs, intersections, and traffic flow.</span>
                 </div>
                 <div className="flex items-start space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span>Answers lock upon submission so you can evaluate the official explanation immediately.</span>
+                  <span>Instant explanation upon submitting each answer.</span>
                 </div>
               </div>
             </div>
@@ -199,50 +205,50 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
 
           {/* STEP 3: Priority & Traps */}
           <Step title="3. Priority & Scenarios">
-            <div className="space-y-4 py-2">
+            <div className="space-y-4 py-1">
               <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
                 <AlertTriangle className="w-5 h-5 text-amber-600" />
-                <h3>Intersection Priority & Cockpit Views</h3>
+                <h3>Intersection Priority</h3>
               </div>
               <p className="text-sm text-charcoal-600 leading-relaxed">
-                Junction questions (Lessons 7 and 8) have the highest error rates. The book features authentic driver's perspective drawings that test your situational awareness:
+                Junctions have the highest error rates. Practice cockpit viewpoints carefully:
               </p>
 
-              {/* Interactive Illustration Preview */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="border border-charcoal-200 rounded-xl overflow-hidden bg-charcoal-50">
+              {/* Illustration Preview */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div className="rounded-xl overflow-hidden bg-charcoal-50">
                   <img 
                     src="/book-images/junction-q44.png" 
                     alt="Junction situation" 
-                    className="w-full h-32 object-contain bg-white border-b border-charcoal-200 p-2" 
+                    className="w-full h-28 object-contain bg-white p-2" 
                   />
-                  <div className="p-3 text-xs">
+                  <div className="p-2.5 text-xs">
                     <span className="font-semibold text-charcoal-900 block mb-0.5">Junction Question 44</span>
                     <span className="text-charcoal-500 text-[11px]">
-                      Analyzing right-of-way when turning across oncoming traffic lanes.
+                      Turning across oncoming traffic.
                     </span>
                   </div>
                 </div>
 
-                <div className="border border-charcoal-200 rounded-xl overflow-hidden bg-charcoal-50">
+                <div className="rounded-xl overflow-hidden bg-charcoal-50">
                   <img 
                     src="/book-images/priority-cockpit-stop-line.png" 
                     alt="Cockpit stop line view" 
-                    className="w-full h-32 object-contain bg-white border-b border-charcoal-200 p-2" 
+                    className="w-full h-28 object-contain bg-white p-2" 
                   />
-                  <div className="p-3 text-xs">
-                    <span className="font-semibold text-charcoal-900 block mb-0.5">Cockpit STOP Line View</span>
+                  <div className="p-2.5 text-xs">
+                    <span className="font-semibold text-charcoal-900 block mb-0.5">Cockpit STOP Line</span>
                     <span className="text-charcoal-500 text-[11px]">
-                      Vehicle position and clear sightlines at transverse stop markings.
+                      Position at transverse stop markings.
                     </span>
                   </div>
                 </div>
               </div>
 
-              <div className="text-xs text-charcoal-600 bg-amber-50/70 border border-amber-200/80 rounded-xl p-3 flex items-start space-x-2.5">
+              <div className="text-xs text-charcoal-600 bg-amber-50/70 rounded-xl p-3 flex items-start space-x-2">
                 <Eye className="w-4 h-4 text-amber-700 flex-shrink-0 mt-0.5" />
-                <span className="leading-relaxed">
-                  <strong>Examiner's Tip:</strong> Always look at three things before choosing an answer: (1) road surface markings (solid white STOP vs broken yield line), (2) other vehicles' indicator lights, and (3) priority signs overhead or on posts.
+                <span>
+                  <strong>Tip:</strong> Always check road markings (STOP vs yield), turn signals, and priority signs.
                 </span>
               </div>
             </div>
@@ -250,44 +256,41 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
 
           {/* STEP 4: Strategy & Mistake Bank */}
           <Step title="4. Mistake Mastery">
-            <div className="space-y-4 py-2">
+            <div className="space-y-3 py-1">
               <div className="flex items-center space-x-2 text-charcoal-900 font-semibold text-base">
                 <HelpCircle className="w-5 h-5 text-charcoal-800" />
-                <h3>The Mistake Bank Strategy</h3>
+                <h3>Mistake Bank Strategy</h3>
               </div>
-              <p className="text-sm text-charcoal-600 leading-relaxed">
-                Rather than memorizing without understanding, use the app's integrated <strong>Mistake Bank</strong> to systematically eliminate errors:
-              </p>
 
               {/* Strategy Steps */}
-              <div className="space-y-2.5">
-                <div className="flex items-start space-x-3 p-3 rounded-xl bg-charcoal-50 border border-charcoal-200 text-xs">
-                  <div className="w-6 h-6 rounded-full bg-charcoal-900 text-white flex items-center justify-center font-bold flex-shrink-0 text-[11px]">
+              <div className="space-y-2 text-xs">
+                <div className="flex items-center space-x-3 p-2.5 rounded-xl bg-charcoal-50">
+                  <div className="w-5 h-5 rounded-full bg-charcoal-900 text-white flex items-center justify-center font-bold flex-shrink-0 text-[10px]">
                     1
                   </div>
                   <div>
-                    <span className="font-semibold text-charcoal-900 block">Automatic Error Capture</span>
-                    <span className="text-charcoal-500">Every question answered incorrectly is instantly saved to your local browser storage.</span>
+                    <span className="font-semibold text-charcoal-900">Auto Error Capture: </span>
+                    <span className="text-charcoal-500">Wrong answers save automatically.</span>
                   </div>
                 </div>
 
-                <div className="flex items-start space-x-3 p-3 rounded-xl bg-charcoal-50 border border-charcoal-200 text-xs">
-                  <div className="w-6 h-6 rounded-full bg-charcoal-900 text-white flex items-center justify-center font-bold flex-shrink-0 text-[11px]">
+                <div className="flex items-center space-x-3 p-2.5 rounded-xl bg-charcoal-50">
+                  <div className="w-5 h-5 rounded-full bg-charcoal-900 text-white flex items-center justify-center font-bold flex-shrink-0 text-[10px]">
                     2
                   </div>
                   <div>
-                    <span className="font-semibold text-charcoal-900 block">Read Official Book Explanations</span>
-                    <span className="text-charcoal-500">Study why the book's solution is correct, referencing the exact original page numbers.</span>
+                    <span className="font-semibold text-charcoal-900">Book Explanations: </span>
+                    <span className="text-charcoal-500">Read the official manual page references.</span>
                   </div>
                 </div>
 
-                <div className="flex items-start space-x-3 p-3 rounded-xl bg-charcoal-50 border border-charcoal-200 text-xs">
-                  <div className="w-6 h-6 rounded-full bg-charcoal-900 text-white flex items-center justify-center font-bold flex-shrink-0 text-[11px]">
+                <div className="flex items-center space-x-3 p-2.5 rounded-xl bg-charcoal-50">
+                  <div className="w-5 h-5 rounded-full bg-charcoal-900 text-white flex items-center justify-center font-bold flex-shrink-0 text-[10px]">
                     3
                   </div>
                   <div>
-                    <span className="font-semibold text-charcoal-900 block">Targeted Re-Drilling</span>
-                    <span className="text-charcoal-500">Launch a dedicated Mistake Quiz to test only your previously missed questions until your Mistake Bank reaches zero.</span>
+                    <span className="font-semibold text-charcoal-900">Targeted Drills: </span>
+                    <span className="text-charcoal-500">Retake mistakes until your bank reaches zero.</span>
                   </div>
                 </div>
               </div>
@@ -316,7 +319,7 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
 
         <button
           onClick={onOpenTopics}
-          className="flex items-center justify-between p-4 rounded-2xl bg-white border border-charcoal-200 text-charcoal-900 hover:border-charcoal-300 hover:bg-charcoal-50 transition-all group"
+          className="flex items-center justify-between p-4 rounded-2xl bg-charcoal-100 text-charcoal-900 hover:bg-charcoal-200/80 transition-all group"
         >
           <div className="flex items-center space-x-3 text-left">
             <div className="w-10 h-10 rounded-xl bg-charcoal-100 flex items-center justify-center">

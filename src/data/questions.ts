@@ -3251,5 +3251,1525 @@ export const QUESTIONS: Question[] = [
     ],
     "correctAnswer": "A",
     "explanation": "A spongy brake pedal indicates hydraulic pressure failure, air bubbles, or fluid leakage, requiring immediate workshop repair (Book Page 114, Lesson 13)."
+  },
+
+  // ── FITNESS TO DRIVE (additional) ──────────────────────────────────────────
+  {
+    "id": "fit-006",
+    "topicId": "fitness-to-drive",
+    "page": 1,
+    "question": "What is the effect of fatigue on a driver's reaction time?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Fatigue increases reaction time significantly, so the vehicle travels further before the driver responds to a hazard" },
+      { "id": "B", "text": "Fatigue improves concentration and shortens reaction time" },
+      { "id": "C", "text": "Reaction time is unaffected by tiredness" },
+      { "id": "D", "text": "Only night-time fatigue affects reaction time" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A tired driver's reaction time can more than double, causing significantly longer stopping distances and higher accident risk (Book Page 1, Lesson 1)."
+  },
+  {
+    "id": "fit-007",
+    "topicId": "fitness-to-drive",
+    "page": 2,
+    "question": "What is the legal blood alcohol limit for drivers in Botswana?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "0.8 per mille (80 mg/100 ml) for ordinary drivers; 0.5 per mille for professional drivers" },
+      { "id": "B", "text": "2.0 per mille (200 mg/100 ml)" },
+      { "id": "C", "text": "1.5 per mille (150 mg/100 ml)" },
+      { "id": "D", "text": "No legal limit exists in Botswana" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Road Traffic Act sets the legal BAC limit at 0.8 per mille for ordinary drivers and 0.5 per mille for professional or learner drivers (Book Page 2, Lesson 1)."
+  },
+  {
+    "id": "fit-008",
+    "topicId": "fitness-to-drive",
+    "page": 2,
+    "question": "You feel unwell and have taken a prescription medicine that the label says may cause drowsiness. What must you do?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Do not drive; consult your doctor or pharmacist about whether the medicine impairs your ability to drive" },
+      { "id": "B", "text": "Drive slowly to compensate for any drowsiness" },
+      { "id": "C", "text": "Drink coffee to counteract the drowsiness and drive normally" },
+      { "id": "D", "text": "Only avoid driving if you feel noticeably drowsy after taking the medicine" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Any medication that may impair alertness, vision, or coordination disqualifies a driver. Medical advice must be sought before driving (Book Page 2, Lesson 1)."
+  },
+  {
+    "id": "fit-009",
+    "topicId": "fitness-to-drive",
+    "page": 3,
+    "question": "What effect does the consumption of cannabis (dagga) have on driving ability?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "It impairs coordination, distorts perception of speed and distance, and slows reaction time — effects that can last many hours" },
+      { "id": "B", "text": "It sharpens alertness and improves night vision" },
+      { "id": "C", "text": "It has no measurable effect on driving ability" },
+      { "id": "D", "text": "Only high doses impair driving; low doses are harmless" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cannabis (THC) impairs motor coordination, depth perception, and reaction time for 4–8 hours or more after use (Book Page 3, Lesson 1)."
+  },
+  {
+    "id": "fit-010",
+    "topicId": "fitness-to-drive",
+    "page": 1,
+    "question": "Which of the following emotional states can negatively affect your driving?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Stress, grief, anxiety, or extreme excitement — all reduce concentration and promote aggressive or erratic behaviour" },
+      { "id": "B", "text": "Only extreme anger affects driving; mild stress improves concentration" },
+      { "id": "C", "text": "Emotional state has no scientifically proven effect on driving" },
+      { "id": "D", "text": "Positive emotions like excitement always improve driving" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Any strong emotion reduces the capacity for calm risk assessment and increases impulsive or erratic decisions behind the wheel (Book Page 1, Lesson 1)."
+  },
+
+  // ── DRIVER PERSONALITY & TRAFFIC ACT (additional) ─────────────────────────
+  {
+    "id": "act-003",
+    "topicId": "road-traffic-act",
+    "page": 5,
+    "question": "What is defensive driving?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Driving in a way that anticipates the mistakes of other road users and adjusts your own behaviour to avoid accidents caused by them" },
+      { "id": "B", "text": "Driving fast to stay ahead of potential hazards" },
+      { "id": "C", "text": "Refusing to give way to anyone under any circumstances" },
+      { "id": "D", "text": "Driving only on roads that you know well" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Defensive driving is a proactive, anticipatory approach that considers the potential errors of others to prevent accidents (Book Page 5, Lesson 2)."
+  },
+  {
+    "id": "act-004",
+    "topicId": "road-traffic-act",
+    "page": 6,
+    "question": "You are involved in a traffic accident causing injury to another person. What are your legal obligations?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Stop immediately, render first aid if safe, secure the scene, call police and emergency services, and stay until police arrive" },
+      { "id": "B", "text": "Drive to the nearest police station and report it the following day" },
+      { "id": "C", "text": "Only stop if the other person is seriously injured" },
+      { "id": "D", "text": "Exchange phone numbers and continue driving" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By law, all drivers involved in an accident causing injury must stop immediately, assist casualties, and report the incident to police (Book Page 6, Road Traffic Act)."
+  },
+  {
+    "id": "act-005",
+    "topicId": "road-traffic-act",
+    "page": 6,
+    "question": "What must you do when an emergency vehicle (ambulance, fire engine, police car) sounds its siren behind you?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Pull over to the left as far as safely possible, stop if necessary, and give the emergency vehicle a clear passage" },
+      { "id": "B", "text": "Accelerate to stay ahead of the emergency vehicle" },
+      { "id": "C", "text": "Continue driving normally; emergency vehicles must find their own way" },
+      { "id": "D", "text": "Move to the right to let the emergency vehicle pass on the left" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "All drivers must immediately clear a path for emergency vehicles by moving left and stopping if required (Book Page 6, Lesson 2)."
+  },
+  {
+    "id": "act-006",
+    "topicId": "road-traffic-act",
+    "page": 5,
+    "question": "What must you do before starting to move off from a stationary position?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Check all mirrors, check blind spots, signal your intention to move off, and only proceed when it is safe" },
+      { "id": "B", "text": "Simply indicate and pull out immediately" },
+      { "id": "C", "text": "Sound your horn twice and move off" },
+      { "id": "D", "text": "No special checks are needed from a stationary position" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Moving off requires a full mirror-signal-blind spot check sequence before entering moving traffic (Book Page 5, Lesson 2)."
+  },
+
+  // ── STATUTORY REGULATIONS & LICENSING (additional) ────────────────────────
+  {
+    "id": "stat-004",
+    "topicId": "statutory-regulations",
+    "page": 7,
+    "question": "At what minimum age may a person apply for a Class B learner's driving licence in Botswana?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "16 years old" },
+      { "id": "B", "text": "18 years old" },
+      { "id": "C", "text": "21 years old" },
+      { "id": "D", "text": "14 years old" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The minimum age for a Class B learner's permit in Botswana is 16 years, though a full licence can only be obtained at 18 (Book Page 7, Lesson 3)."
+  },
+  {
+    "id": "stat-005",
+    "topicId": "statutory-regulations",
+    "page": 7,
+    "question": "What documents must a driver carry at all times when operating a motor vehicle?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Valid driving licence, vehicle registration certificate (blue book), and a valid third-party insurance certificate" },
+      { "id": "B", "text": "Only their national identity card" },
+      { "id": "C", "text": "Only the vehicle registration certificate" },
+      { "id": "D", "text": "No documents are required unless stopped by police" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Drivers must carry a valid driving licence, the vehicle's registration book, and proof of insurance at all times (Book Page 7, Lesson 3)."
+  },
+  {
+    "id": "stat-006",
+    "topicId": "statutory-regulations",
+    "page": 8,
+    "question": "What happens to your driving licence if your vision deteriorates to below the required standard?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "You must not drive; your licence may be endorsed with a condition requiring corrective spectacles, and regular eye tests are obligatory" },
+      { "id": "B", "text": "Nothing happens; eyesight is not checked after the initial licence test" },
+      { "id": "C", "text": "You may continue driving provided you have someone in the car" },
+      { "id": "D", "text": "The licence is automatically suspended for 1 year" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Visual standards must be maintained throughout a driver's licence validity. Poor eyesight uncorrected by lenses is grounds for licence suspension (Book Page 8, Lesson 3)."
+  },
+  {
+    "id": "stat-007",
+    "topicId": "statutory-regulations",
+    "page": 8,
+    "question": "What is the purpose of the demerit point system in Botswana?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "To penalise repeat traffic offenders by accumulating points leading to licence suspension or cancellation" },
+      { "id": "B", "text": "To reward good drivers with discounted vehicle insurance" },
+      { "id": "C", "text": "To register each vehicle's annual service record" },
+      { "id": "D", "text": "It is not used in Botswana" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The demerit point system assigns penalty points for traffic offences; accumulating a threshold triggers licence suspension (Book Page 8, Lesson 3)."
+  },
+
+  // ── TRAFFIC ROUTES (additional) ───────────────────────────────────────────
+  {
+    "id": "route-003",
+    "topicId": "traffic-routes",
+    "page": 9,
+    "question": "What is the maximum permitted speed for passenger vehicles on national highways in Botswana?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "120 km/h unless a lower speed is posted" },
+      { "id": "B", "text": "160 km/h" },
+      { "id": "C", "text": "80 km/h on all roads outside town" },
+      { "id": "D", "text": "100 km/h on all roads" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The national highway speed limit for light vehicles in Botswana is 120 km/h, subject to any lower posted limit (Book Page 9, Lesson 4)."
+  },
+  {
+    "id": "route-004",
+    "topicId": "traffic-routes",
+    "page": 10,
+    "question": "What must you do before entering a motorway or dual carriageway from an on-ramp?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Accelerate on the on-ramp to reach approximately the same speed as motorway traffic, signal, check mirrors and blind spots, then merge smoothly" },
+      { "id": "B", "text": "Stop at the end of the on-ramp and wait for a gap" },
+      { "id": "C", "text": "Force your way into the main carriageway; traffic there must yield to merging vehicles" },
+      { "id": "D", "text": "Merge at any speed; motorway drivers always leave enough space" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Speed matching before merging prevents dangerous speed differentials between merging and through traffic (Book Page 10, Lesson 4)."
+  },
+  {
+    "id": "route-005",
+    "topicId": "traffic-routes",
+    "page": 10,
+    "question": "What additional dangers should you reckon with when driving on gravel or unpaved roads?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Reduced traction, loose stones damaging your vehicle, corrugations, drifting sand, and hidden potholes requiring significantly lower speed" },
+      { "id": "B", "text": "Gravel roads are perfectly safe at normal highway speeds" },
+      { "id": "C", "text": "Gravel improves grip compared to tarmac" },
+      { "id": "D", "text": "Only night driving on gravel presents special risks" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Gravel surfaces have far lower grip than sealed roads; stones can damage tyres, and corrugations cause vehicle instability at speed (Book Page 10, Lesson 4)."
+  },
+  {
+    "id": "route-006",
+    "topicId": "traffic-routes",
+    "page": 11,
+    "question": "What should you do when you are about to overtake a vehicle that is turning left?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Wait until the vehicle has completed the turn before overtaking, as it may swing wide to the right before turning left" },
+      { "id": "B", "text": "Overtake on the left side while the vehicle is turning" },
+      { "id": "C", "text": "Accelerate past on the right simultaneously" },
+      { "id": "D", "text": "Sound your horn to alert the turning driver and continue overtaking" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Long vehicles and buses swing wide before turning; attempting to overtake at this moment causes side-impact collisions (Book Page 11, Lesson 4)."
+  },
+
+  // ── SPEED, DISTANCE & WARNING SIGNALS (additional) ────────────────────────
+  {
+    "id": "spd-004",
+    "topicId": "speed-and-distance",
+    "page": 15,
+    "question": "At 120 km/h, approximately how many metres does a vehicle travel during a 1-second reaction time before the driver begins braking?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "About 33 metres" },
+      { "id": "B", "text": "About 10 metres" },
+      { "id": "C", "text": "About 50 metres" },
+      { "id": "D", "text": "About 5 metres" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "At 120 km/h (33.3 m/s), a vehicle travels approximately 33 metres per second — the entire distance covered before the driver's foot even reaches the brake (Book Page 15, Lesson 5)."
+  },
+  {
+    "id": "spd-005",
+    "topicId": "speed-and-distance",
+    "page": 15,
+    "question": "If you double your speed from 50 km/h to 100 km/h, what happens to your braking distance (excluding reaction time)?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "The braking distance becomes four times as long" },
+      { "id": "B", "text": "The braking distance doubles" },
+      { "id": "C", "text": "The braking distance remains the same" },
+      { "id": "D", "text": "The braking distance is only 1.5 times as long" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Braking distance is proportional to the square of speed (kinetic energy). Doubling speed quadruples the braking distance (Book Page 15, Lesson 5)."
+  },
+  {
+    "id": "spd-006",
+    "topicId": "speed-and-distance",
+    "page": 16,
+    "question": "What is the minimum safe following distance in wet or slippery conditions?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "At least double the dry-road following distance (minimum 4-second gap)" },
+      { "id": "B", "text": "The same as dry road conditions" },
+      { "id": "C", "text": "Only 1 second is needed in modern cars with ABS" },
+      { "id": "D", "text": "5 metres regardless of speed" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Wet roads reduce tyre grip significantly, increasing braking distances. The recommended gap in adverse conditions is at least double the normal 2-second rule (Book Page 16, Lesson 5)."
+  },
+  {
+    "id": "spd-007",
+    "topicId": "speed-and-distance",
+    "page": 17,
+    "question": "In which situations may you use your vehicle's horn?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Only to warn other road users of imminent danger; not in built-up areas between 20:00 and 06:00 except in an emergency" },
+      { "id": "B", "text": "Any time you wish; the horn is for general communication" },
+      { "id": "C", "text": "Only when greeting friends on the road" },
+      { "id": "D", "text": "Horns are prohibited in Botswana except on motorways" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The horn is a safety device for genuine danger warnings. Using it unnecessarily or at night in urban areas is a traffic offence (Book Page 17, Lesson 5)."
+  },
+  {
+    "id": "spd-008",
+    "topicId": "speed-and-distance",
+    "page": 13,
+    "question": "What is the speed limit for vehicles towing a trailer in Botswana on a national highway?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "100 km/h (or the posted limit if lower)" },
+      { "id": "B", "text": "120 km/h — same as without a trailer" },
+      { "id": "C", "text": "80 km/h regardless of road type" },
+      { "id": "D", "text": "60 km/h everywhere with a trailer" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vehicles towing trailers have a reduced speed limit of 100 km/h on national highways due to reduced stability and longer stopping distances (Book Page 13, Lesson 5)."
+  },
+
+  // ── RIGHT OF WAY & PRIORITY (additional) ─────────────────────────────────
+  {
+    "id": "prio-009",
+    "topicId": "priority-right-of-way",
+    "page": 27,
+    "question": "You are turning left at a junction. A cyclist is approaching straight ahead on your left. Who has right of way?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "The cyclist has right of way; you must yield and wait until the cyclist has passed safely" },
+      { "id": "B", "text": "You have priority since you are in a motor vehicle" },
+      { "id": "C", "text": "Both must stop and negotiate who goes first" },
+      { "id": "D", "text": "The cyclist must move to the pavement to let you turn" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Traffic travelling straight ahead has priority over traffic turning across their path, regardless of vehicle type (Book Page 27, Lesson 6)."
+  },
+  {
+    "id": "prio-010",
+    "topicId": "priority-right-of-way",
+    "page": 28,
+    "question": "What do you do when a traffic officer directs you to stop while you are facing a green traffic light?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Obey the traffic officer's signal immediately; a police officer's signal overrides all traffic lights and signs" },
+      { "id": "B", "text": "Ignore the officer and proceed because the green light gives you priority" },
+      { "id": "C", "text": "Flash your headlights to warn the officer you are proceeding" },
+      { "id": "D", "text": "Stop and argue about the green light" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A traffic officer's hand signals take precedence over all traffic light signals and road signs at all times (Book Page 28, Lesson 6)."
+  },
+  {
+    "id": "prio-011",
+    "topicId": "priority-right-of-way",
+    "page": 29,
+    "question": "What does a flashing amber traffic light at a junction mean?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Proceed with caution; yield to other traffic and pedestrians before continuing" },
+      { "id": "B", "text": "Full stop mandatory; treat as a red light" },
+      { "id": "C", "text": "Proceed at full speed — the junction is clear" },
+      { "id": "D", "text": "The traffic light is broken; ignore it and proceed" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A flashing amber light is a yield warning: proceed only after checking that it is safe, giving way to conflicting traffic (Book Page 29, Lesson 6)."
+  },
+  {
+    "id": "prio-012",
+    "topicId": "priority-right-of-way",
+    "page": 30,
+    "question": "On an unmarked equal intersection (no signs, no markings), who has right of way?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "The vehicle approaching from the right has right of way ('right before left' rule)" },
+      { "id": "B", "text": "The vehicle that arrives first proceeds first" },
+      { "id": "C", "text": "The largest vehicle proceeds first" },
+      { "id": "D", "text": "The vehicle on the main road proceeds first" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "At unmarked equal intersections, the fundamental rule is 'right before left': traffic from your right has right of way (Book Page 30, Lesson 6)."
+  },
+  {
+    "id": "prio-013",
+    "topicId": "priority-right-of-way",
+    "page": 31,
+    "question": "You are on a priority road approaching a junction. A vehicle is waiting on the minor road to your right. What is your priority?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "You have right of way on the priority road; the minor road driver must yield to you" },
+      { "id": "B", "text": "The minor road vehicle has priority because it is to your right" },
+      { "id": "C", "text": "Both vehicles must stop simultaneously" },
+      { "id": "D", "text": "Whoever reaches the junction first proceeds" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A yellow diamond priority road sign grants right of way over all joining side roads regardless of their direction (Book Page 31, Lesson 6)."
+  },
+  {
+    "id": "prio-014",
+    "topicId": "priority-right-of-way",
+    "page": 32,
+    "question": "What action is required when you approach a railway level crossing with flashing red lights and an audible warning?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Stop behind the stop line immediately; never proceed until all lights are off and no train is visible or audible" },
+      { "id": "B", "text": "Slow down and proceed carefully if no train is immediately visible" },
+      { "id": "C", "text": "Only stop if there are physical barriers across the road" },
+      { "id": "D", "text": "Hoot and proceed; trains always stop for road traffic" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Flashing red lights at a level crossing are a mandatory stop signal regardless of physical barriers; trains cannot stop quickly (Book Page 32, Lesson 6)."
+  },
+
+  // ── ROAD SIGNS (additional) ───────────────────────────────────────────────
+  {
+    "id": "sign-023",
+    "topicId": "road-signs",
+    "page": 43,
+    "question": "What does this traffic sign warn you about?",
+    "image": "/book-images/sign-downhill.png",
+    "options": [
+      { "id": "A", "text": "A steep downhill gradient; use a lower gear and engine braking to avoid brake fade" },
+      { "id": "B", "text": "A steep uphill; switch to low gear to climb" },
+      { "id": "C", "text": "Road works with surface ramps ahead" },
+      { "id": "D", "text": "A series of speed bumps ahead" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A downhill gradient warning sign means prolonged brake use risks overheating; select a low gear before the descent begins (Book Page 43, Lesson 7)."
+  },
+  {
+    "id": "sign-024",
+    "topicId": "road-signs",
+    "page": 44,
+    "question": "What does this traffic sign indicate?",
+    "image": "/book-images/sign-road-narrows.png",
+    "options": [
+      { "id": "A", "text": "The road narrows from both sides ahead; reduce speed and be prepared to give way" },
+      { "id": "B", "text": "Road widening begins ahead; merge freely" },
+      { "id": "C", "text": "The speed limit is reduced to the width of the road in km/h" },
+      { "id": "D", "text": "One-way traffic begins" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Road narrows from both sides: approach slowly, be prepared to yield to oncoming vehicles, and reduce speed (Book Page 44, Lesson 7)."
+  },
+  {
+    "id": "sign-025",
+    "topicId": "road-signs",
+    "page": 45,
+    "question": "What does this sign indicate?",
+    "image": "/book-images/sign-pedestrians.png",
+    "options": [
+      { "id": "A", "text": "A pedestrian zone or area frequented by pedestrians; slow down and give way to people on foot" },
+      { "id": "B", "text": "Pedestrians are prohibited from this road" },
+      { "id": "C", "text": "A jogging or athletics track crosses the road" },
+      { "id": "D", "text": "A school bus stop is ahead" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The pedestrian warning sign alerts drivers to an area with significant foot traffic — slow down and be prepared to stop (Book Page 45, Lesson 7)."
+  },
+  {
+    "id": "sign-026",
+    "topicId": "road-signs",
+    "page": 47,
+    "question": "What does this traffic sign indicate?",
+    "image": "/book-images/sign-two-way.png",
+    "options": [
+      { "id": "A", "text": "Two-way traffic begins ahead; keep to the left and expect oncoming traffic" },
+      { "id": "B", "text": "Traffic must drive in both lanes simultaneously" },
+      { "id": "C", "text": "Overtaking in both directions is permitted" },
+      { "id": "D", "text": "Road works with alternating single-lane flow" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "This sign warns drivers that a one-way road is about to become two-way; move to the left lane and expect opposing traffic (Book Page 47, Lesson 7)."
+  },
+  {
+    "id": "sign-027",
+    "topicId": "road-signs",
+    "page": 48,
+    "question": "What does a solid white centre line (unbroken line) painted on the road mean?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Overtaking and crossing to the opposite side of the road is prohibited" },
+      { "id": "B", "text": "The speed limit changes at this point" },
+      { "id": "C", "text": "Vehicles must stop at this line" },
+      { "id": "D", "text": "Motorcycles may cross the line to filter through traffic" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A solid, unbroken white centre line is a barrier line: drivers may not cross or straddle it to overtake or change direction (Book Page 48, Lesson 7)."
+  },
+  {
+    "id": "sign-028",
+    "topicId": "road-signs",
+    "page": 49,
+    "question": "What does a broken white centre line mean?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Overtaking and lane changing is permitted when it is safe to do so" },
+      { "id": "B", "text": "The road ends ahead" },
+      { "id": "C", "text": "Pedestrians may cross the road here" },
+      { "id": "D", "text": "The speed limit applies only on this side of the line" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A broken or dashed white line separates traffic lanes; drivers may cross it to overtake when the road ahead is clear (Book Page 49, Lesson 7)."
+  },
+  {
+    "id": "sign-029",
+    "topicId": "road-signs",
+    "page": 55,
+    "question": "What does a red circle with a white centre containing a black number on a road sign indicate?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "A maximum speed limit prohibition — you must not exceed this speed" },
+      { "id": "B", "text": "A recommended advisory speed" },
+      { "id": "C", "text": "A minimum speed requirement" },
+      { "id": "D", "text": "A speed limit that applies only to heavy vehicles" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A red circle with a white background and black figure is a regulatory prohibition sign showing the maximum permitted speed (Book Page 55, Lesson 7)."
+  },
+  {
+    "id": "sign-030",
+    "topicId": "road-signs",
+    "page": 57,
+    "question": "What must you do when you see this sign at a junction?",
+    "image": "/book-images/sign-danger-cross.png",
+    "options": [
+      { "id": "A", "text": "Reduce speed and be prepared to yield or stop; a dangerous crossroads with restricted visibility lies ahead" },
+      { "id": "B", "text": "Accelerate to pass quickly before other vehicles arrive" },
+      { "id": "C", "text": "Sound your horn and proceed normally" },
+      { "id": "D", "text": "Only trucks need to slow down at this sign" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A danger crossroads warning indicates a hazardous intersection where accidents are common; reduce speed and proceed with extreme caution (Book Page 57, Lesson 7)."
+  },
+  {
+    "id": "sign-031",
+    "topicId": "road-signs",
+    "page": 60,
+    "question": "What is indicated by a blue rectangular sign with white text and an arrow?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "An information or direction sign — indicating routes, facilities, or required directions" },
+      { "id": "B", "text": "A prohibition sign forbidding entry" },
+      { "id": "C", "text": "A danger warning sign" },
+      { "id": "D", "text": "A sign showing where to pay a road toll" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Blue rectangular signs are informatory signs providing direction, route, or facility information rather than commands or prohibitions (Book Page 60, Lesson 7)."
+  },
+
+  // ── DIFFERENT ROAD USERS (additional) ─────────────────────────────────────
+  {
+    "id": "usr-003",
+    "topicId": "road-users",
+    "page": 71,
+    "question": "How must you behave when approaching a school bus that is stopped with its hazard lights flashing and children boarding or alighting?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Stop and wait until all children have safely reached the pavement and the bus moves off or signals you to proceed" },
+      { "id": "B", "text": "Drive slowly past the bus on the opposite side" },
+      { "id": "C", "text": "Hoot to warn children and proceed carefully" },
+      { "id": "D", "text": "Overtake the bus quickly before more children cross" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Children around stopped school buses are unpredictable; drivers must stop and wait until all children are clear of the road (Book Page 71, Lesson 8)."
+  },
+  {
+    "id": "usr-004",
+    "topicId": "road-users",
+    "page": 72,
+    "question": "When overtaking a cyclist on an open road, what minimum lateral clearance must you give?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "At least 1.5 metres of lateral clearance between your vehicle and the cyclist" },
+      { "id": "B", "text": "30 centimetres is sufficient" },
+      { "id": "C", "text": "Only a half a metre is required at low speeds" },
+      { "id": "D", "text": "No minimum distance — just pass carefully" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A minimum 1.5 m lateral passing distance protects cyclists from wind buffeting and allows for swerving to avoid road hazards (Book Page 72, Lesson 8)."
+  },
+  {
+    "id": "usr-005",
+    "topicId": "road-users",
+    "page": 73,
+    "question": "What must you reckon with when livestock (cattle, goats) are on or near the road?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Animals are unpredictable; reduce speed significantly, switch on hazard lights if stopped, and do not sound the horn as it may startle them into the road" },
+      { "id": "B", "text": "Livestock always stay on the verge and pose no hazard to traffic" },
+      { "id": "C", "text": "Drive past quickly so as not to spook the animals by lingering" },
+      { "id": "D", "text": "Sound your horn continuously to clear animals from the road" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Animals bolt unpredictably when startled; a horn can cause a herd to scatter across the road. Slow approach and patience are essential (Book Page 73, Lesson 8)."
+  },
+  {
+    "id": "usr-006",
+    "topicId": "road-users",
+    "page": 74,
+    "question": "What must you do when approaching a pedestrian crossing (zebra crossing) where a pedestrian is waiting to cross?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Reduce speed and stop to allow the pedestrian to cross safely" },
+      { "id": "B", "text": "Hoot to warn the pedestrian and proceed at reduced speed" },
+      { "id": "C", "text": "Only stop if the pedestrian has already stepped onto the crossing" },
+      { "id": "D", "text": "Flash your headlights to signal it is safe for the pedestrian to cross" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pedestrians at marked crossings have right of way. Drivers must yield and stop when a pedestrian indicates intent to cross (Book Page 74, Lesson 8)."
+  },
+  {
+    "id": "usr-007",
+    "topicId": "road-users",
+    "page": 75,
+    "question": "What must you do when you see an elderly person crossing the road slowly?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Be patient; stop well clear of them and wait without sounding your horn or revving your engine" },
+      { "id": "B", "text": "Hoot to encourage them to hurry" },
+      { "id": "C", "text": "Creep forward slowly to show them you are waiting" },
+      { "id": "D", "text": "Overtake them by mounting the pavement briefly" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Elderly pedestrians move more slowly and may have impaired hearing. Any pressure or noise may startle or confuse them (Book Page 75, Lesson 8)."
+  },
+
+  // ── DRIVING MANOEUVRES (additional) ──────────────────────────────────────
+  {
+    "id": "man-003",
+    "topicId": "driving-manoeuvres",
+    "page": 83,
+    "question": "What must you check before beginning to overtake another vehicle?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "The road ahead must be clear for a sufficient distance, the vehicle behind must not be overtaking, signal your intention, check blind spots, and only overtake when safe" },
+      { "id": "B", "text": "Only check the rearview mirror" },
+      { "id": "C", "text": "Only check that the vehicle in front is not signalling" },
+      { "id": "D", "text": "No checks are needed; simply pull out and pass" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A complete 'mirror-signal-blind-spot-check' sequence is required before every overtaking manoeuvre (Book Page 83, Lesson 9)."
+  },
+  {
+    "id": "man-004",
+    "topicId": "driving-manoeuvres",
+    "page": 84,
+    "question": "What is meant by 'undertaking' and when is it generally prohibited?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Passing a slower vehicle by overtaking on its left side; generally prohibited on single carriageway roads except in slow-moving queued traffic" },
+      { "id": "B", "text": "Stopping behind another vehicle to push it" },
+      { "id": "C", "text": "Driving at the same speed as the vehicle ahead" },
+      { "id": "D", "text": "Reversing past a slower vehicle" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Undertaking (passing on the left/inside) is dangerous and prohibited on normal roads, except in slow-moving queued traffic or turning situations (Book Page 84, Lesson 9)."
+  },
+  {
+    "id": "man-005",
+    "topicId": "driving-manoeuvres",
+    "page": 85,
+    "question": "How must you turn your wheels when parking facing uphill with a kerb?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Turn the front wheels away from the kerb (to the right), so if the vehicle rolls back it will be stopped by the kerb" },
+      { "id": "B", "text": "Turn wheels sharply towards the kerb (to the left) when facing uphill" },
+      { "id": "C", "text": "Leave wheels straight when parking on any hill" },
+      { "id": "D", "text": "It does not matter which way wheels are turned" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Facing uphill: wheels turned away from kerb (right) mean if the vehicle rolls it touches the kerb and stops; in reverse: wheels turned towards kerb for downhill parking (Book Page 85, Lesson 9)."
+  },
+  {
+    "id": "man-006",
+    "topicId": "driving-manoeuvres",
+    "page": 86,
+    "question": "When reversing, what precautions must you take?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Check all around the vehicle, use mirrors and look over your shoulder, reverse slowly, and have a person guide you if reversing distance is long or visibility is poor" },
+      { "id": "B", "text": "Reverse quickly to minimise time blocking other traffic" },
+      { "id": "C", "text": "Only check the rearview mirror; side mirrors are optional" },
+      { "id": "D", "text": "Sound the horn while reversing so pedestrians hear you" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Reversing requires all-round checks including physical looks over the shoulder, as mirrors have blind spots — especially important for pedestrians (Book Page 86, Lesson 9)."
+  },
+  {
+    "id": "man-007",
+    "topicId": "driving-manoeuvres",
+    "page": 87,
+    "question": "Where are U-turns generally prohibited?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "On motorways and dual carriageways, in tunnels, on bridges, at pedestrian crossings, in one-way streets, and wherever sight lines are restricted" },
+      { "id": "B", "text": "Only in built-up areas during peak hours" },
+      { "id": "C", "text": "Only where a 'No U-turn' sign is posted" },
+      { "id": "D", "text": "U-turns are always permitted if the road is wide enough" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "U-turns are hazardous on high-speed or restricted roads; they are prohibited by law in several locations regardless of signage (Book Page 87, Lesson 9)."
+  },
+
+  // ── PARKING & TOWING (additional) ─────────────────────────────────────────
+  {
+    "id": "park-003",
+    "topicId": "parking-and-towing",
+    "page": 93,
+    "question": "Where are you prohibited from parking?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "On pedestrian crossings, in front of driveways, within 5 metres of a fire hydrant, on a bend, on a crest, in a tunnel, and where yellow kerb markings appear" },
+      { "id": "B", "text": "Only in areas marked with a 'No Parking' sign" },
+      { "id": "C", "text": "Only in front of schools" },
+      { "id": "D", "text": "Parking is permitted anywhere provided hazard lights are on" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Traffic law prohibits parking in numerous locations that obstruct visibility, block emergency access, or create hazards for other road users (Book Page 93, Lesson 10)."
+  },
+  {
+    "id": "park-004",
+    "topicId": "parking-and-towing",
+    "page": 94,
+    "question": "If you park your vehicle on a gradient and there is NO kerb, which way should the front wheels be turned?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Turn the wheels towards the roadside verge so the vehicle rolls off the road rather than into traffic if the brakes fail" },
+      { "id": "B", "text": "Leave the wheels straight" },
+      { "id": "C", "text": "Turn wheels towards the centre of the road" },
+      { "id": "D", "text": "Only the handbrake is needed; wheel direction does not matter" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "With no kerb, angle wheels to the verge side so a runaway vehicle moves away from traffic rather than into the lane (Book Page 94, Lesson 10)."
+  },
+  {
+    "id": "park-005",
+    "topicId": "parking-and-towing",
+    "page": 100,
+    "question": "What is the maximum speed limit when towing a broken-down vehicle with a tow rope in Botswana?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "30 km/h in built-up areas; 60 km/h on open roads" },
+      { "id": "B", "text": "120 km/h — the standard highway limit applies" },
+      { "id": "C", "text": "80 km/h anywhere with a tow rope" },
+      { "id": "D", "text": "No special speed limit applies when towing by rope" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A tow rope offers no rigid control; strict speed limits apply: 30 km/h in town and 60 km/h on open roads to allow reaction time (Book Page 100, Lesson 10)."
+  },
+  {
+    "id": "park-006",
+    "topicId": "parking-and-towing",
+    "page": 101,
+    "question": "What safety equipment must you carry in your vehicle by law in Botswana?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "A reflective warning triangle, a fire extinguisher (recommended), and a first aid kit" },
+      { "id": "B", "text": "A spare steering wheel" },
+      { "id": "C", "text": "A tow rope and a spare set of keys" },
+      { "id": "D", "text": "No specific equipment is legally mandated" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A reflective triangle is a mandatory requirement; a fire extinguisher and first aid kit are strongly recommended (Book Page 101, Lesson 10)."
+  },
+
+  // ── SPECIAL SITUATIONS (additional) ──────────────────────────────────────
+  {
+    "id": "spec-003",
+    "topicId": "special-situations",
+    "page": 103,
+    "question": "What must you do when driving at night on an unlit road and meeting oncoming vehicles?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Switch from full beam to dipped headlights when an oncoming vehicle is within 150 metres" },
+      { "id": "B", "text": "Keep full beam on to see the road ahead clearly" },
+      { "id": "C", "text": "Switch off all lights to avoid blinding the oncoming driver" },
+      { "id": "D", "text": "Only dip when the oncoming driver flashes their lights first" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Full beam dazzles oncoming drivers and must be switched to dipped (low beam) at approximately 150 m from an oncoming vehicle (Book Page 103, Lesson 11)."
+  },
+  {
+    "id": "spec-004",
+    "topicId": "special-situations",
+    "page": 105,
+    "question": "You are involved in an accident and someone is bleeding heavily. What is the first aid priority?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Apply firm direct pressure to the wound with a clean cloth to control bleeding, call emergency services immediately, and do not remove embedded objects" },
+      { "id": "B", "text": "Give the person water to drink before treating the wound" },
+      { "id": "C", "text": "Remove the person from the vehicle before treating injuries" },
+      { "id": "D", "text": "Apply a tourniquet to all limb wounds regardless of severity" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Controlling severe haemorrhage is the highest priority in trauma first aid — direct firm pressure without disturbing embedded objects (Book Page 105, Lesson 11)."
+  },
+  {
+    "id": "spec-005",
+    "topicId": "special-situations",
+    "page": 106,
+    "question": "What must you do before moving an injured person from a wrecked vehicle?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Only move them if there is immediate life-threatening danger (fire, flooding); otherwise leave them in position and await qualified paramedics" },
+      { "id": "B", "text": "Move them immediately as it is always safer outside the vehicle" },
+      { "id": "C", "text": "Have bystanders drag them clear as quickly as possible" },
+      { "id": "D", "text": "Move them only if they ask you to" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Moving a trauma victim risks worsening spinal injuries; only move in life-threatening situations and use proper head-and-neck immobilisation technique (Book Page 106, Lesson 11)."
+  },
+  {
+    "id": "spec-006",
+    "topicId": "special-situations",
+    "page": 107,
+    "question": "What must drivers do to create an emergency corridor for approaching emergency vehicles on a multi-lane motorway?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Left-lane vehicles move to the far left; right-lane vehicles move to the far right, creating a clear gap in the centre for emergency vehicles" },
+      { "id": "B", "text": "All vehicles pull into the left emergency lane" },
+      { "id": "C", "text": "Vehicles slow down but remain in their lane" },
+      { "id": "D", "text": "Only the right lane moves; left-lane vehicles stay" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The emergency corridor is formed by left-lane traffic moving left and all other lanes moving right, creating a central passage (Book Page 107, Lesson 11)."
+  },
+
+  // ── TECHNICAL CONDITIONS & LOADING (additional) ──────────────────────────
+  {
+    "id": "tech-003",
+    "topicId": "technical-conditions",
+    "page": 113,
+    "question": "What can happen if a tyre is significantly under-inflated?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Excessive heat builds up in the tyre sidewalls, increasing the risk of blowout, and fuel consumption increases due to higher rolling resistance" },
+      { "id": "B", "text": "The vehicle becomes easier to steer and braking improves" },
+      { "id": "C", "text": "Under-inflation only affects tyre appearance, not safety" },
+      { "id": "D", "text": "Tyre life increases with lower pressure" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Under-inflated tyres flex excessively, generating dangerous heat that can cause sudden catastrophic blowouts, especially at highway speeds (Book Page 113, Lesson 13)."
+  },
+  {
+    "id": "tech-004",
+    "topicId": "technical-conditions",
+    "page": 114,
+    "question": "What are the effects of overloading a vehicle beyond its permissible maximum mass?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Longer braking distances, reduced steering response, increased tyre wear and risk of blowout, and suspension/structural damage" },
+      { "id": "B", "text": "Better stability and improved fuel economy" },
+      { "id": "C", "text": "Only the speedometer reading is affected" },
+      { "id": "D", "text": "Overloading only damages roads, not the vehicle" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Exceeding GVM reduces handling, dramatically lengthens stopping distances, and stresses all vehicle systems beyond their design parameters (Book Page 114, Lesson 13)."
+  },
+  {
+    "id": "tech-005",
+    "topicId": "technical-conditions",
+    "page": 115,
+    "question": "What must you check on your vehicle lights before every journey at night?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "That all headlights, taillights, brake lights, indicators, and number plate lights are working and correctly aimed" },
+      { "id": "B", "text": "Only that the headlights switch on" },
+      { "id": "C", "text": "Only the left-hand indicator, as the right indicator faces traffic" },
+      { "id": "D", "text": "No checks are required since modern cars have self-diagnostic systems" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Faulty lights are illegal and dangerous; all lights must function correctly before driving at night — including number plate illumination (Book Page 115, Lesson 13)."
+  },
+  {
+    "id": "tech-006",
+    "topicId": "technical-conditions",
+    "page": 116,
+    "question": "What must you check regarding your vehicle's load before a long journey?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "That the load is securely fastened, cannot shift or fall off, does not exceed maximum roof or trailer load ratings, and does not obstruct the driver's visibility" },
+      { "id": "B", "text": "That the load looks neat and tidy on the outside" },
+      { "id": "C", "text": "Only that the tailgate is closed" },
+      { "id": "D", "text": "No checks are needed if the load is below the roofline" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Unsecured loads can shift causing loss of control, or fall off causing accidents; legal requirements mandate proper load securing (Book Page 116, Lesson 13)."
+  },
+
+  // ── ENVIRONMENTALLY SENSITIVE DRIVING (additional) ───────────────────────
+  {
+    "id": "env-002",
+    "topicId": "environmental-driving",
+    "page": 123,
+    "question": "What is the most fuel-efficient way to slow down when you see a red traffic light ahead?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Lift off the accelerator and allow the vehicle to decelerate naturally using engine braking, only applying the footbrake at the end" },
+      { "id": "B", "text": "Brake hard from full speed at the last moment" },
+      { "id": "C", "text": "Keep accelerating until close to the light, then brake heavily" },
+      { "id": "D", "text": "Switch the engine off while coasting" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Coasting with engine braking uses zero fuel on modern fuel-injected vehicles and reduces brake wear (Book Page 123, Lesson 14)."
+  },
+  {
+    "id": "env-003",
+    "topicId": "environmental-driving",
+    "page": 124,
+    "question": "At what engine speed should you generally change to a higher gear in normal city driving to save fuel?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Between 2,000 and 2,500 rpm for petrol engines; between 1,500 and 2,000 rpm for diesel engines" },
+      { "id": "B", "text": "Only above 4,000 rpm" },
+      { "id": "C", "text": "Only when the engine sounds strained (around 5,000 rpm)" },
+      { "id": "D", "text": "Gear choice does not affect fuel consumption" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Shifting up early at low revs keeps the engine in its most efficient torque range, reducing fuel consumption significantly (Book Page 124, Lesson 14)."
+  },
+  {
+    "id": "env-004",
+    "topicId": "environmental-driving",
+    "page": 125,
+    "question": "How does tyre pressure affect fuel consumption and the environment?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Under-inflated tyres increase rolling resistance, consuming more fuel and producing more CO₂ emissions" },
+      { "id": "B", "text": "Tyre pressure has no effect on fuel consumption" },
+      { "id": "C", "text": "Over-inflated tyres always save more fuel" },
+      { "id": "D", "text": "Only summer tyres affect fuel consumption" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every 0.5 bar of under-inflation increases fuel consumption by approximately 2–3% and raises CO₂ output accordingly (Book Page 125, Lesson 14)."
+  },
+  {
+    "id": "env-005",
+    "topicId": "environmental-driving",
+    "page": 125,
+    "question": "How can roof racks, luggage boxes, and bike carriers affect fuel economy when not in use?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "They increase aerodynamic drag significantly, raising fuel consumption by up to 10–15% even when empty; they should be removed when not needed" },
+      { "id": "B", "text": "They improve stability at speed and do not affect fuel economy" },
+      { "id": "C", "text": "Only a loaded roof rack affects fuel economy" },
+      { "id": "D", "text": "They reduce wind noise, lowering fuel consumption" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Even empty external carriers create substantial aerodynamic resistance. Removing them when unused can reduce fuel costs by up to 15% (Book Page 125, Lesson 14)."
+  },
+
+  // ── PRIORITY / RIGHT OF WAY — image-based scenarios (additional) ──────────
+  {
+    "id": "prio-015",
+    "topicId": "priority-right-of-way",
+    "page": 29,
+    "question": "Which conduct is correct in this junction situation?",
+    "image": "/book-images/junction-p29-q15.png",
+    "options": [
+      { "id": "A", "text": "I allow the red car to proceed; I may pass in front of the green car" },
+      { "id": "B", "text": "I proceed first because I arrived first" },
+      { "id": "C", "text": "The green car proceeds before everyone" },
+      { "id": "D", "text": "Everyone must stop simultaneously" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The red car on your right has priority over you ('right before left'). The green car must yield to you, so you may proceed in front of it after yielding to the red car (Book Page 29, Lesson 6, Q15)."
+  },
+  {
+    "id": "prio-016",
+    "topicId": "priority-right-of-way",
+    "page": 29,
+    "question": "Which conduct is correct in this junction situation?",
+    "image": "/book-images/junction-p29-q16.png",
+    "options": [
+      { "id": "A", "text": "The cyclist must wait; I may pass in front of the motorcycle" },
+      { "id": "B", "text": "The motorcycle goes first, then me, then the cyclist" },
+      { "id": "C", "text": "I must wait for both the cyclist and the motorcycle" },
+      { "id": "D", "text": "Only the cyclist has priority in this situation" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Traffic crossing your path from the right yields to you; you yield to traffic from your right. Assess each approaching vehicle's direction relative to yours (Book Page 29, Lesson 6, Q16)."
+  },
+  {
+    "id": "prio-017",
+    "topicId": "priority-right-of-way",
+    "page": 29,
+    "question": "Which conduct is correct in this junction situation?",
+    "image": "/book-images/junction-p29-q17.png",
+    "options": [
+      { "id": "A", "text": "I allow the truck to proceed; the yellow car must wait for me" },
+      { "id": "B", "text": "I drive through first; I have right of way over both" },
+      { "id": "C", "text": "The yellow car goes first, then I go, then the truck" },
+      { "id": "D", "text": "All vehicles have equal right of way and proceed together" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The truck is on your right — yield to it. The yellow car must yield to you (Book Page 29, Lesson 6, Q17)."
+  },
+  {
+    "id": "prio-018",
+    "topicId": "priority-right-of-way",
+    "page": 29,
+    "question": "Which conduct is correct in this junction situation?",
+    "image": "/book-images/junction-p29-q18.png",
+    "options": [
+      { "id": "A", "text": "I must allow the cyclist to turn; the blue car must wait for me" },
+      { "id": "B", "text": "I go first, then the cyclist, then the blue car" },
+      { "id": "C", "text": "The blue car has right of way over everyone" },
+      { "id": "D", "text": "No one proceeds until a police officer arrives" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A cyclist turning across your path has oncoming traffic priority; you yield to the cyclist. The blue car behind must wait (Book Page 29, Lesson 6, Q18)."
+  },
+  {
+    "id": "prio-019",
+    "topicId": "priority-right-of-way",
+    "page": 31,
+    "question": "Which conduct is correct in this priority road junction situation?",
+    "image": "/book-images/junction-p31-q20.png",
+    "options": [
+      { "id": "A", "text": "I proceed; the vehicle joining from the side road must yield to me on the priority road" },
+      { "id": "B", "text": "I yield because the other vehicle arrived first" },
+      { "id": "C", "text": "Both vehicles must wait for traffic signals" },
+      { "id": "D", "text": "The vehicle from the right always has priority regardless of signs" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A yellow diamond priority road sign grants right of way to traffic on the priority road over all side-street traffic (Book Page 31, Lesson 6, Q20)."
+  },
+  {
+    "id": "prio-020",
+    "topicId": "priority-right-of-way",
+    "page": 31,
+    "question": "Which conduct is correct at this Give Way junction?",
+    "image": "/book-images/junction-p31-q22.png",
+    "options": [
+      { "id": "A", "text": "I must wait and yield to all vehicles on the priority road before proceeding" },
+      { "id": "B", "text": "I proceed immediately if no vehicle is directly beside me" },
+      { "id": "C", "text": "I hoot and proceed cautiously" },
+      { "id": "D", "text": "I have priority because I am turning right" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A 'Give Way' sign means yield to ALL traffic on the intersecting priority road — approaching vehicles from either direction (Book Page 31, Lesson 6, Q22)."
+  },
+  {
+    "id": "prio-021",
+    "topicId": "priority-right-of-way",
+    "page": 33,
+    "question": "Which conduct is correct in this situation with a bus, cyclist and STOP sign?",
+    "image": "/book-images/junction-p33-q28.png",
+    "options": [
+      { "id": "A", "text": "I must allow the cyclist to proceed; I must allow the bus to proceed; I must first stop at the stop line" },
+      { "id": "B", "text": "I stop, then proceed immediately; the bus and cyclist must wait" },
+      { "id": "C", "text": "I proceed in front of the bus but after the cyclist" },
+      { "id": "D", "text": "Everyone except the bus must yield at a STOP sign" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "At a STOP sign you must come to a complete standstill, then yield to ALL traffic (bus and cyclist) before entering the junction (Book Page 33, Lesson 6, Q28)."
+  },
+  {
+    "id": "prio-022",
+    "topicId": "priority-right-of-way",
+    "page": 33,
+    "question": "Which conduct is correct in this junction situation?",
+    "image": "/book-images/junction-p33-q30.png",
+    "options": [
+      { "id": "A", "text": "I must wait" },
+      { "id": "B", "text": "I proceed; vehicles entering the roundabout have priority" },
+      { "id": "C", "text": "I hoot to signal my intention and proceed" },
+      { "id": "D", "text": "Only trucks must yield in this situation" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Traffic already in the roundabout (or on the priority road) has right of way. You must wait at the Give Way line until it is safe (Book Page 33, Lesson 6, Q30)."
+  },
+  {
+    "id": "prio-023",
+    "topicId": "priority-right-of-way",
+    "page": 33,
+    "question": "Which conduct is correct in this junction with a tram/bus approaching?",
+    "image": "/book-images/junction-p33-q29.png",
+    "options": [
+      { "id": "A", "text": "I must wait for the tram/bus to pass before I turn" },
+      { "id": "B", "text": "I turn quickly before the tram arrives" },
+      { "id": "C", "text": "Rail vehicles must always yield to road traffic" },
+      { "id": "D", "text": "I sound my horn and the tram must stop" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trams and buses on rails cannot steer around you; they always have priority over turning traffic (Book Page 33, Lesson 6, Q29)."
+  },
+
+  // ── ROAD SIGNS — image-based (additional from p49) ───────────────────────
+  {
+    "id": "sign-032",
+    "topicId": "road-signs",
+    "page": 49,
+    "question": "What must you reckon with when you see this downhill warning sign?",
+    "image": "/book-images/sign-downhill-800m.png",
+    "options": [
+      { "id": "A", "text": "A downhill slope stops 800 m in length; use engine braking and avoid prolonged brake use" },
+      { "id": "B", "text": "The road is 800 m long and then becomes flat" },
+      { "id": "C", "text": "A steep uphill climb of 800 m follows" },
+      { "id": "D", "text": "Maximum speed increases to 800 m/h in this section" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The supplementary '800 m' plate tells drivers the downhill section lasts 800 metres; select a low gear before the descent to avoid brake fade (Book Page 49, Lesson 7, Q13)."
+  },
+  {
+    "id": "sign-033",
+    "topicId": "road-signs",
+    "page": 49,
+    "question": "What does this road sign warn about?",
+    "image": "/book-images/sign-uphill-12.png",
+    "options": [
+      { "id": "A", "text": "A steep uphill gradient of 12%; use a lower gear to maintain control and not stall" },
+      { "id": "B", "text": "Road ends in 12 kilometres" },
+      { "id": "C", "text": "Maximum speed is 12 km/h" },
+      { "id": "D", "text": "Vehicles heavier than 12 tonnes are prohibited" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An uphill gradient sign with percentage tells drivers to engage a lower gear before the climb to prevent stalling or overheating (Book Page 49, Lesson 7)."
+  },
+  {
+    "id": "sign-034",
+    "topicId": "road-signs",
+    "page": 49,
+    "question": "What does this traffic sign warn you of?",
+    "image": "/book-images/sign-uneven-road.png",
+    "options": [
+      { "id": "A", "text": "An uneven or bumpy road surface ahead; reduce speed to avoid losing vehicle control" },
+      { "id": "B", "text": "A speed bump precisely 1 metre high" },
+      { "id": "C", "text": "Road works with fresh asphalt" },
+      { "id": "D", "text": "An entry ramp to a motorway" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The uneven road sign warns of potholes, corrugations, or surface irregularities. Reduce speed to maintain vehicle stability and tyre contact (Book Page 49, Lesson 7)."
+  },
+  {
+    "id": "sign-035",
+    "topicId": "road-signs",
+    "page": 49,
+    "question": "What do you do when you see this road narrows (from right) sign?",
+    "image": "/book-images/sign-road-narrows-right.png",
+    "options": [
+      { "id": "A", "text": "Reduce speed, give precedence to oncoming traffic, and use the zipper merge method where lanes reduce" },
+      { "id": "B", "text": "Accelerate to get through before it narrows" },
+      { "id": "C", "text": "Move to the extreme right of the road" },
+      { "id": "D", "text": "Only buses and trucks need to slow down" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Road narrows from the right: merge smoothly with oncoming traffic having priority; use the 'zipper' cooperative merge method (Book Page 49, Lesson 7)."
+  },
+
+  // ── DIFFERENT ROAD USERS — image-based (additional from p83) ─────────────
+  {
+    "id": "usr-008",
+    "topicId": "road-users",
+    "page": 79,
+    "question": "A van is blocking your view on a zebra crossing. What do you do in this situation?",
+    "image": "/book-images/zebra-pedestrian-situation.png",
+    "options": [
+      { "id": "A", "text": "Wait at the zebra crossing until the van has cleared and you can see whether pedestrians are crossing" },
+      { "id": "B", "text": "Drive around the van onto the crossing while hooting" },
+      { "id": "C", "text": "Proceed immediately; the van's presence means no pedestrians are crossing" },
+      { "id": "D", "text": "Flash your headlights at the van to move it" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A vehicle blocking your view at a zebra crossing conceals pedestrians. You must wait until sight is clear — never assume the crossing is empty (Book Page 79, Lesson 8)."
+  },
+  {
+    "id": "usr-009",
+    "topicId": "road-users",
+    "page": 71,
+    "question": "A pedestrian is walking on the roadway because there is no pavement. How should you pass?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Give the pedestrian as much space as possible, slow down, and be prepared to stop" },
+      { "id": "B", "text": "Hoot continuously so the pedestrian moves aside" },
+      { "id": "C", "text": "Drive past at normal speed as the road is wide enough" },
+      { "id": "D", "text": "Pedestrians on the roadway have no rights; proceed normally" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Where no pavement exists, pedestrians use the roadway facing traffic. Drivers must give them maximum safe clearance and reduce speed (Book Page 71, Lesson 8)."
+  },
+  {
+    "id": "usr-010",
+    "topicId": "road-users",
+    "page": 72,
+    "question": "What must you do before overtaking a cyclist who is riding close to the left kerb?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Check mirrors and oncoming traffic, signal, wait for a gap in oncoming traffic, then overtake giving at least 1.5 m clearance" },
+      { "id": "B", "text": "Simply pull out and pass immediately at any speed" },
+      { "id": "C", "text": "Hoot to alert the cyclist and then overtake" },
+      { "id": "D", "text": "Only overtake cyclists at night when no oncoming vehicles are present" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Overtaking a cyclist requires a full mirror-signal-check sequence plus adequate lateral clearance of at least 1.5 m to protect them from wind buffet and door zones (Book Page 72, Lesson 8)."
+  },
+
+  // ── DRIVING MANOEUVRES — additional ───────────────────────────────────────
+  {
+    "id": "man-008",
+    "topicId": "driving-manoeuvres",
+    "page": 83,
+    "question": "What must the overtaking vehicle do after passing the vehicle in front?",
+    "image": "/book-images/priority-bakki-overtaking.png",
+    "options": [
+      { "id": "A", "text": "Indicate left, check mirror, move back to the left lane only after the overtaken vehicle is clearly visible in the rearview mirror" },
+      { "id": "B", "text": "Move back immediately once the front bumper passes the other vehicle" },
+      { "id": "C", "text": "Stay in the right lane; it is safer" },
+      { "id": "D", "text": "Flash hazard lights to signal the overtaken driver" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Return to the left lane only when the overtaken vehicle is fully visible in your rearview mirror, ensuring adequate clearance before cutting back (Book Page 83, Lesson 9)."
+  },
+  {
+    "id": "man-009",
+    "topicId": "driving-manoeuvres",
+    "page": 84,
+    "question": "On a two-lane road you want to overtake. An oncoming vehicle appears. What must you do?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Abort the overtake immediately — slow down and return to the left lane before the oncoming vehicle reaches you" },
+      { "id": "B", "text": "Complete the overtake quickly before the oncoming vehicle arrives" },
+      { "id": "C", "text": "Flash your lights at the oncoming vehicle to warn it to stop" },
+      { "id": "D", "text": "Move to the extreme right verge to pass the oncoming vehicle" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If an oncoming vehicle appears during overtaking and there is insufficient space to complete it safely, abort immediately and return to your lane (Book Page 84, Lesson 9)."
+  },
+  {
+    "id": "man-010",
+    "topicId": "driving-manoeuvres",
+    "page": 86,
+    "question": "What are the three-point turn steps in the correct order?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Signal right, steer hard right while moving forward slowly, stop before the kerb; reverse while steering hard left; drive forward in new direction" },
+      { "id": "B", "text": "Reverse first, then steer right, then drive forward" },
+      { "id": "C", "text": "Drive forward in a wide arc without reversing" },
+      { "id": "D", "text": "Only perform a U-turn; three-point turns are illegal" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A three-point turn uses: forward (steering right), reverse (steering left), then forward — all with mirror checks and indicators throughout (Book Page 86, Lesson 9)."
+  },
+
+  // ── SPECIAL SITUATIONS — additional ──────────────────────────────────────
+  {
+    "id": "spec-007",
+    "topicId": "special-situations",
+    "page": 103,
+    "question": "You are driving at night when your headlights suddenly fail. What must you do?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Switch on hazard warning lights immediately, pull off the road safely, and do not continue driving" },
+      { "id": "B", "text": "Continue driving slowly using your phone torch" },
+      { "id": "C", "text": "Drive as fast as possible to the nearest town" },
+      { "id": "D", "text": "Only use the rear fog lamp and continue driving" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Driving without functioning headlights at night is illegal and extremely dangerous. Stop safely off the road immediately (Book Page 103, Lesson 11)."
+  },
+  {
+    "id": "spec-008",
+    "topicId": "special-situations",
+    "page": 104,
+    "question": "What must you do if you are involved in an accident and there is a risk of fire?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Switch off the ignition, do not smoke, keep bystanders back, use a fire extinguisher if safe, and call emergency services immediately" },
+      { "id": "B", "text": "Open all doors and windows to ventilate the vehicle" },
+      { "id": "C", "text": "Only call the fire brigade; do nothing else" },
+      { "id": "D", "text": "Drive the vehicle away from the scene to prevent blocking traffic" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vehicle fires can engulf a car rapidly. Switching off the ignition removes the ignition source; a fire extinguisher can suppress a small fuel leak fire before it spreads (Book Page 104, Lesson 11)."
+  },
+
+  // ── TECHNICAL CONDITIONS — additional ─────────────────────────────────────
+  {
+    "id": "tech-007",
+    "topicId": "technical-conditions",
+    "page": 115,
+    "question": "What is the purpose of ABS (Anti-lock Braking System)?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "It prevents wheel lockup during heavy braking, allowing the driver to steer around obstacles while braking hard" },
+      { "id": "B", "text": "It increases braking distance on all surfaces" },
+      { "id": "C", "text": "It automatically applies brakes when sensors detect an obstacle" },
+      { "id": "D", "text": "It replaces the need for a handbrake on hills" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ABS modulates brake pressure many times per second to prevent lockup, maintaining steering control during emergency braking — but it does not shorten stopping distance on loose surfaces (Book Page 115, Lesson 13)."
+  },
+  {
+    "id": "tech-008",
+    "topicId": "technical-conditions",
+    "page": 116,
+    "question": "How do you check whether your vehicle's brake lights are working when alone?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Reverse close to a wall or garage door and apply the brakes; the red reflection confirms working brake lights" },
+      { "id": "B", "text": "It is impossible to check brake lights without a second person" },
+      { "id": "C", "text": "Only a workshop can test brake lights" },
+      { "id": "D", "text": "Watch the dashboard warning light when braking" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Reversing toward a reflective surface lets a driver confirm brake light function without an assistant (Book Page 116, Lesson 13)."
+  },
+
+  // ── PARKING & TOWING — additional ─────────────────────────────────────────
+  {
+    "id": "park-007",
+    "topicId": "parking-and-towing",
+    "page": 97,
+    "question": "You park your vehicle at night on the roadway. What is required?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Leave parking lights on (sidelights) if the road is unlit or inadequately lit, or place a warning triangle behind the vehicle" },
+      { "id": "B", "text": "Park anywhere and switch off all lights" },
+      { "id": "C", "text": "Leave full headlights on to warn approaching traffic" },
+      { "id": "D", "text": "No requirements — parking lights are only for breakdowns" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A vehicle parked on an unlit or poorly lit road at night must display parking lights (sidelights) to be visible to approaching traffic (Book Page 97, Lesson 10)."
+  },
+  {
+    "id": "park-008",
+    "topicId": "parking-and-towing",
+    "page": 102,
+    "question": "When towing a trailer, which of the following is required?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "The trailer must have functioning brake lights, indicators, and number plate lighting that mirror the towing vehicle" },
+      { "id": "B", "text": "The trailer does not need lights if less than 2 metres long" },
+      { "id": "C", "text": "Only the towing vehicle's lights are required by law" },
+      { "id": "D", "text": "Trailers must carry a yellow flashing light on top" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "All trailers used on public roads must be equipped with fully functioning brake lights, turn signals, taillights, and number plate illumination (Book Page 102, Lesson 10)."
+  },
+
+  // ── STATUTORY REGULATIONS — additional ───────────────────────────────────
+  {
+    "id": "stat-008",
+    "topicId": "statutory-regulations",
+    "page": 7,
+    "question": "Which vehicle class can a Class EB licence holder drive that a Class B holder cannot?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "A light motor vehicle towing a trailer exceeding 750 kg GVM" },
+      { "id": "B", "text": "A heavy rigid truck exceeding 16 tonnes" },
+      { "id": "C", "text": "A passenger bus with more than 16 seats" },
+      { "id": "D", "text": "A solo motorcycle with a sidecar" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Class EB extends Class B to cover combination vehicles where the trailer exceeds 750 kg GVM but the total combination does not exceed 3,500 kg (Book Page 7, Lesson 3)."
+  },
+  {
+    "id": "stat-009",
+    "topicId": "statutory-regulations",
+    "page": 8,
+    "question": "What is the roadworthy certificate (fitness certificate) in Botswana used for?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "It certifies that the vehicle meets minimum safety standards and is mechanically fit to be used on public roads" },
+      { "id": "B", "text": "It is a receipt for annual road licence fees" },
+      { "id": "C", "text": "It allows the owner to sell the vehicle without inspection" },
+      { "id": "D", "text": "It is an optional document requested only by insurance companies" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A roadworthy (fitness) certificate is a mandatory periodic inspection confirming a vehicle meets the mechanical and safety standards required for road use (Book Page 8, Lesson 3)."
+  },
+
+  // ── TRAFFIC ROUTES — additional ───────────────────────────────────────────
+  {
+    "id": "route-007",
+    "topicId": "traffic-routes",
+    "page": 11,
+    "question": "On a two-lane dual carriageway, in which situation may you use the right-hand lane continuously?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "When the left lane is so busy that frequent lane changes would be more dangerous than remaining in the right lane" },
+      { "id": "B", "text": "Whenever you are travelling at the maximum speed limit" },
+      { "id": "C", "text": "At all times; the right lane is the normal driving lane" },
+      { "id": "D", "text": "When your vehicle weighs more than 2 tonnes" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The right lane is for overtaking; return to the left lane as soon as safely possible. Only in heavy congested traffic may staying right briefly be safer (Book Page 11, Lesson 4)."
+  },
+  {
+    "id": "route-008",
+    "topicId": "traffic-routes",
+    "page": 12,
+    "question": "What must you do before you exit a motorway at an off-ramp?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Signal left in good time, move to the left lane, and reduce speed gradually on the deceleration lane" },
+      { "id": "B", "text": "Brake hard on the motorway before the exit" },
+      { "id": "C", "text": "Change lanes at the last moment to avoid slowing traffic" },
+      { "id": "D", "text": "No action needed; motorway lanes end automatically at exits" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Early signalling and smooth deceleration on the off-ramp prevent sudden braking that could cause rear-end collisions from following motorway traffic (Book Page 12, Lesson 4)."
+  },
+
+  // ── FITNESS TO DRIVE — additional ─────────────────────────────────────────
+  {
+    "id": "fit-011",
+    "topicId": "fitness-to-drive",
+    "page": 3,
+    "question": "How does mobile phone use while driving affect safety?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "It significantly increases reaction time, reduces situational awareness, and dramatically increases crash risk — even hands-free calls are distracting" },
+      { "id": "B", "text": "Only texting is dangerous; voice calls are perfectly safe" },
+      { "id": "C", "text": "Mobile phones only affect inexperienced drivers" },
+      { "id": "D", "text": "Using a speakerphone causes no impairment" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Any phone use — including hands-free — impairs cognitive processing of road hazards. Research shows phone distraction is equivalent to or worse than alcohol impairment (Book Page 3, Lesson 1)."
+  },
+  {
+    "id": "fit-012",
+    "topicId": "fitness-to-drive",
+    "page": 1,
+    "question": "At what time of day does the human body experience peak fatigue and risk of microsleep?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Between 2:00 and 6:00 AM and again between 1:00 and 3:00 PM (post-lunch dip)" },
+      { "id": "B", "text": "Only after 8 hours of continuous driving" },
+      { "id": "C", "text": "Only during night hours before midnight" },
+      { "id": "D", "text": "Fatigue follows no predictable pattern and cannot be anticipated" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The circadian rhythm creates two danger zones: the early hours before dawn and early afternoon. Drivers are most vulnerable to microsleep in these windows (Book Page 1, Lesson 1)."
+  },
+
+  // ── DRIVER PERSONALITY — additional ──────────────────────────────────────
+  {
+    "id": "act-007",
+    "topicId": "road-traffic-act",
+    "page": 5,
+    "question": "Why is it important to signal your intentions clearly and in good time?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Other road users need enough time to react and adjust to your intended movement" },
+      { "id": "B", "text": "Indicators only need to be used at traffic lights" },
+      { "id": "C", "text": "Signalling is optional if the road ahead is empty" },
+      { "id": "D", "text": "Signals are only required at night" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Early signalling gives following and crossing traffic adequate time to predict your manoeuvre and avoid collision — a fundamental courtesy and legal requirement (Book Page 5, Lesson 2)."
+  },
+  {
+    "id": "act-008",
+    "topicId": "road-traffic-act",
+    "page": 6,
+    "question": "What is the purpose of wearing a seatbelt?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "To prevent ejection from the vehicle and to distribute crash forces over the stronger parts of the body, drastically reducing injury severity" },
+      { "id": "B", "text": "Only to satisfy legal requirements" },
+      { "id": "C", "text": "Only to protect front-seat passengers" },
+      { "id": "D", "text": "Seatbelts are only required at speeds above 100 km/h" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Seatbelts halve the risk of death and serious injury in accidents by preventing occupant ejection and managing crash energy. All occupants must wear them (Book Page 6, Road Traffic Act)."
+  },
+
+  // ── SPEED & DISTANCE — additional ────────────────────────────────────────
+  {
+    "id": "spd-009",
+    "topicId": "speed-and-distance",
+    "page": 14,
+    "question": "What is 'aquaplaning' (hydroplaning) and how can it be prevented?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Aquaplaning occurs when water lifts the tyres off the road surface causing complete loss of steering; prevent it by reducing speed in heavy rain and maintaining adequate tyre tread depth" },
+      { "id": "B", "text": "Aquaplaning only affects heavy trucks in puddles" },
+      { "id": "C", "text": "It is controlled by applying more throttle to push through the water" },
+      { "id": "D", "text": "Modern cars cannot aquaplane due to traction control" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aquaplaning happens when tyre channels cannot clear water fast enough; the tyre floats on a water film with zero grip. Only speed reduction and tread depth prevent it (Book Page 14, Lesson 5)."
+  },
+  {
+    "id": "spd-010",
+    "topicId": "speed-and-distance",
+    "page": 16,
+    "question": "What additional stopping distance must you reckon with on loose gravel compared to dry tarmac?",
+    "image": null,
+    "options": [
+      { "id": "A", "text": "Stopping distance can be up to 50–100% longer on loose gravel than on dry tarmac" },
+      { "id": "B", "text": "Gravel and tarmac have identical stopping distances" },
+      { "id": "C", "text": "Gravel roads improve braking because they create more friction" },
+      { "id": "D", "text": "Only about 5% extra distance is needed" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Loose gravel has significantly lower tyre friction coefficient than dry asphalt, causing much longer stopping distances and unpredictable directional stability (Book Page 16, Lesson 5)."
   }
 ];

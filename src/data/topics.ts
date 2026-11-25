@@ -22,7 +22,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 7,
     "description": "Danger warning signs, regulatory signs, mandatory directions, informatory signs, and railway level crossings.",
     "iconName": "AlertTriangle",
-    "questionCount": 22
+    "questionCount": 35
   },
   {
     "id": "priority-right-of-way",
@@ -30,7 +30,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 6,
     "description": "Junction priority, right-before-left rule, traffic light signals, police officer hand signals, and complex intersections.",
     "iconName": "GitMerge",
-    "questionCount": 8
+    "questionCount": 23
   },
   {
     "id": "fitness-to-drive",
@@ -38,7 +38,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 1,
     "description": "Physical capability, fatigue management, alcohol blood levels, medications, narcotics, and emotional readiness.",
     "iconName": "UserCheck",
-    "questionCount": 5
+    "questionCount": 12
   },
   {
     "id": "road-traffic-act",
@@ -46,7 +46,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 2,
     "description": "Defensive driving, consideration towards others, reacting to aggressive drivers, and basic rules of the road.",
     "iconName": "Shield",
-    "questionCount": 2
+    "questionCount": 8
   },
   {
     "id": "statutory-regulations",
@@ -54,7 +54,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 3,
     "description": "Driver licensing categories, PrDP requirements, learner permits, vehicle registration, and documentation.",
     "iconName": "FileText",
-    "questionCount": 3
+    "questionCount": 9
   },
   {
     "id": "traffic-routes",
@@ -62,7 +62,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 4,
     "description": "Choosing lanes, motorway and dual carriageway rules, road conditions, dirt tracks, and hazards.",
     "iconName": "MapPin",
-    "questionCount": 2
+    "questionCount": 8
   },
   {
     "id": "speed-and-distance",
@@ -70,7 +70,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 5,
     "description": "Safe following distances, braking distances, centrifugal forces on bends, stopping distance formulas, and horns.",
     "iconName": "Gauge",
-    "questionCount": 3
+    "questionCount": 10
   },
   {
     "id": "road-users",
@@ -78,7 +78,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 8,
     "description": "Interactions with pedestrians, children, elderly people, cyclists, domestic livestock, and wild game.",
     "iconName": "Users",
-    "questionCount": 2
+    "questionCount": 10
   },
   {
     "id": "driving-manoeuvres",
@@ -86,7 +86,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 9,
     "description": "Overtaking rules, lane changing, turning across oncoming traffic, reversing, and U-turns.",
     "iconName": "Compass",
-    "questionCount": 2
+    "questionCount": 10
   },
   {
     "id": "parking-and-towing",
@@ -94,7 +94,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 10,
     "description": "Parking prohibitions, securing cars on slopes, warning triangles, breakdown precautions, and towing trailers.",
     "iconName": "Car",
-    "questionCount": 2
+    "questionCount": 8
   },
   {
     "id": "special-situations",
@@ -102,7 +102,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 11,
     "description": "Night driving, headlight dazzling, sudden fog, emergency vehicle channels, and demerit points.",
     "iconName": "LifeBuoy",
-    "questionCount": 2
+    "questionCount": 8
   },
   {
     "id": "technical-conditions",
@@ -110,7 +110,7 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 13,
     "description": "Tyre pressures, braking systems, vehicle lights, towing weight limits, and passenger safety.",
     "iconName": "Wrench",
-    "questionCount": 2
+    "questionCount": 8
   },
   {
     "id": "environmental-driving",
@@ -118,6 +118,6 @@ export const TOPICS: Topic[] = [
     "lessonNumber": 14,
     "description": "Fuel conservation, emission controls, noise pollution prevention, and eco-friendly driving habits.",
     "iconName": "Leaf",
-    "questionCount": 1
+    "questionCount": 5
   }
 ];
