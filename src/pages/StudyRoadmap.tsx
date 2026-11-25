@@ -26,27 +26,25 @@ export const StudyRoadmap: React.FC<StudyRoadmapProps> = ({
     <div className="space-y-8 max-w-4xl mx-auto">
       {/* Hero Banner with Watercolour background */}
       <div
-        className="relative rounded-2xl overflow-hidden min-h-[160px] sm:min-h-[200px] flex flex-col justify-end"
+        className="relative rounded-2xl overflow-hidden min-h-[180px] sm:min-h-[220px] flex flex-col justify-end"
         style={{
           backgroundImage: `url('/Watercolour Young Drivers and City Road.png')`,
           backgroundSize: 'cover',
-          backgroundPosition: 'center bottom',
+          backgroundPosition: 'center center',
           backgroundRepeat: 'no-repeat',
         }}
       >
-        {/* Gradient overlay so text is readable on the lighter top */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/60 via-white/30 to-white/5 pointer-events-none" />
+        {/* Subtle bottom fade only — let the artwork breathe */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
         <div className="relative z-10 p-5 sm:p-7">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/70 backdrop-blur-sm text-charcoal-700 text-xs font-semibold mb-3">
-            <Compass className="w-3.5 h-3.5 text-charcoal-900" />
-            <span>Class B & EB Study Guide</span>
+          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-black/30 text-white text-xs font-semibold mb-3">
+            <Compass className="w-3.5 h-3.5 text-white" />
+            <span>Class B &amp; EB Study Guide</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-charcoal-950 tracking-tight drop-shadow-sm">
+          <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
             Theory Exam Roadmap
           </h1>
-          <p className="text-sm sm:text-base text-charcoal-700 mt-1 max-w-xl leading-relaxed">
-            Step-by-step preparation for the official Botswana DRTS theory exam.
-          </p>
+
         </div>
       </div>
 
